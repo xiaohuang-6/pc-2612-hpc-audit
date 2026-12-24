@@ -1,0 +1,70 @@
+{
+  "schema": "samples",
+  "columns_desc": "",
+  "meta_sample": {
+    "pc": 2612,
+    "task": 0,
+    "target": 512
+  },
+  "shard_count": 6,
+  "total_records": 3072,
+  "has_failed_field": false,
+  "failed_total": 0,
+  "seed_total": 0,
+  "unique_seeds": 0,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "schema": "samples",
+      "records": 512
+    },
+    {
+      "file": "results_1.json.gz",
+      "schema": "samples",
+      "records": 512
+    },
+    {
+      "file": "results_2.json.gz",
+      "schema": "samples",
+      "records": 512
+    },
+    {
+      "file": "results_3.json.gz",
+      "schema": "samples",
+      "records": 512
+    },
+    {
+      "file": "results_4.json.gz",
+      "schema": "samples",
+      "records": 512
+    },
+    {
+      "file": "results_5.json.gz",
+      "schema": "samples",
+      "records": 512
+    }
+  ],
+  "numeric_stats": {
+    "n": {
+      "count": 3072,
+      "min": 32.0,
+      "max": 96.0,
+      "mean": 64.0,
+      "std": 26.12789058968724
+    },
+    "parity_error": {
+      "count": 3072,
+      "min": 4.595480992184421e-18,
+      "max": 2.0612521775069263e-17,
+      "mean": 9.772659418588417e-18,
+      "std": 1.966278569977298e-18
+    },
+    "width": {
+      "count": 3072,
+      "min": 0.0,
+      "max": 8.0,
+      "mean": 4.0,
+      "std": 2.313916039185348
+    }
+  }
+}

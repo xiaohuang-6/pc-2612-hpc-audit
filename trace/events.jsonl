@@ -1,0 +1,2 @@
+{"seq": 1, "timestamp": "2026-12-24T13:03:18Z", "event": "archive-PC-2612", "summary": "Archived 6 completed shard(s) (3072 records) and solver source losslessly into data/ with SHA-256 manifest."}
+{"seq": 2, "timestamp": "2026-12-24T13:03:18Z", "event": "verify-PC-2612", "summary": "AUDIT VERIFICATION: PASS\nshards=6 total_records=3072 numeric_fields_verified=3 failed_total=0\nseeds=0/0\nmanifest_files=8\ntamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_count': 'REJECTED', 'perturbed_stat': 'REJECTED'}"}
